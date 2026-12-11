@@ -1,5 +1,6 @@
 ---
 title: Learnly Privacy Policy
+layout: plain
 permalink: /privacy-policy/
 ---
 # Learnly Privacy Policy

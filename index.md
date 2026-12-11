@@ -1,5 +1,6 @@
 ---
 title: Learnly
+layout: plain
 ---
 
 # Learnly

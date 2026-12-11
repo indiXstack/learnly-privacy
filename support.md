@@ -1,5 +1,6 @@
 ---
 title: Learnly Support
+layout: plain
 permalink: /support/
 ---
 # Learnly Support
