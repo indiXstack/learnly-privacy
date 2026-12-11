@@ -5,5 +5,5 @@ layout: plain
 
 # Learnly
 
-- [Privacy policy](/privacy-policy/)
-- [Support](/support/)
+- [Privacy policy]({{ '/privacy-policy/' | relative_url }})
+- [Support]({{ '/support/' | relative_url }})

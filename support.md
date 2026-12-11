@@ -32,4 +32,4 @@ Learnly's text sizes are fixed at present. A future update will follow the syste
 
 ## Privacy
 
-See the [privacy policy](/privacy-policy/).
+See the [privacy policy]({{ '/privacy-policy/' | relative_url }}).
